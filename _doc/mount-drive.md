@@ -62,7 +62,7 @@ categories: linux admin howto drive
 
    <p class="personalised-default">Make sure you adjust the target of this command, <code class="language-plaintext highlighter-rouge">${HOME}/rescer201800002-cer-researchfolder-test</code> in this example, to the location you used when you mounted your research drive.</p>
 
-See [Advanced drive mounting in Linux environments](/_doc/mount-advanced.md) for more information.
+See [Advanced drive mounting in Linux environments]({{ site.baseurl }}{% link _doc/mount-advanced.md %}) for more information.
 
 <script src='{{"/assets/doc/personalised-instructions.js" | relative_url}}'></script>
 <script>initPersonalisedInstructions("linux", { exampleName: "rescer201800002-cer-researchfolder-test", exampleBasePath: "//research.drive.auckland.ac.nz/" })</script>
