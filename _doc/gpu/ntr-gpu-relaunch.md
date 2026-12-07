@@ -29,6 +29,8 @@ So, it's strongly recommended to save your data to volumes instead of the root d
 
 ## Taking snapshots of your root disk
 
+> **⚠️ Important: Shut off your GPU instance before taking a snapshot.** Snapshotting a running instance with a GPU attached will fail. Before creating the snapshot, completely power off the instance, either by running `sudo shutdown -h now` inside the instance or by choosing **Shut Off Instance** in the Nectar Dashboard. Wait until the instance's power state shows **Shutdown** before you create the snapshot.
+
 To backup data in your root disk, you can use the snapshot feature provided by Nectar. Please refer to [Snapshots](https://tutorials.rc.nectar.org.au/snapshots/01-overview) for more information.
 
 If your root disk is large, creating a snapshot may take some time. Therefore, it's recommended to create the snapshot well before your reservation expires. Also, please make sure you have enough quota in your project to store the snapshot. Finally, changes made to the root disk after creating the snapshot will not be saved. So, please create the snapshot only when you have finished all your work and are ready to terminate the GPU instance.
