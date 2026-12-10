@@ -25,3 +25,5 @@ eResearch services are available to doctoral students and University staff for t
 ### **Suspension or Withdrawal of Services:**
 
 Service users should expect email correspondence regarding specific requirements of acceptable use (e.g. service review or need for security maintenance). Failure to abide by these terms and specific requirements may result in a suspension of service followed by a withdrawal of service.
+
+Research Drives which are not used within 12 months of provisioning will be deleted.
